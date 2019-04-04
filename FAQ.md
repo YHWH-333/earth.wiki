@@ -58,6 +58,8 @@ Two reasons:
 
 See the answer above regarding mental illness.
 
+---
+
 ## On "The Issues"
 
 ### Where do you lean politically?
