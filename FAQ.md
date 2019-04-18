@@ -9,6 +9,10 @@
 As I mentioned, my work server contains a lot of trade secrets, personal comments, and other content which should not be in human hands. Just because I'm open-sourcing the universe doesn't mean I want you to know about how we run things
 out here.
 
+### Why did you release this code?
+
+There's a [separate page](https://github.com/YHWH-333/earth/wiki/Purpose) for that question.
+
 ---
 
 ## On Religion/Metaphysics
@@ -58,6 +62,12 @@ Two reasons:
 
 See the answer above regarding mental illness.
 
+### Is there any objective basis for morality?
+
+Your Souls have developed in such a way as to create a subroutine called a conscience. This is where people who are irreligious tend to find their moral compasses, and it seems to have developed as a means of keeping all of you from murdering each other over resources and acting as typical animals.
+
+However, this is a subjective source of morality; the consciences of individuals develop in different (and often incompatible) ways. It interests me that there are so many different ways of viewing morals, and I have no objective answer to give. Just live your best life and let others do the same, I suppose.
+
 ---
 
 ## On "The Issues"
@@ -69,3 +79,7 @@ That's none of your business. You `Human`s need to figure your _own_ affairs out
 ### What about the people in power now?
 
 Leadership on Earth has an inherent problem: you're all `Human`s, fallible in your own ways, yet you need to entrust your rules and regulations to _someone_. So you choose whoever is best at pretending to represent you, although in the end whomever you choose will likely be just as driven by personal interest as you are. There are many humans who truly care about the wellbeing of others, of course, but there are also those who are there for personal gain, and they typically have the willpower to shove themselves up the ladder and get elected. That's just how the AI developed; I have nothing to do with that.
+
+### Is `[Insert Politician/Celebrity Here]` guilty of `[Insert Crime/Immoral Act Here]`?
+
+I could tell you. I have the data. But it's a lot more fun for Me to let all of you figure things out for yourselves. I'd prefer not to interfere.
