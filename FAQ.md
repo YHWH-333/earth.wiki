@@ -23,6 +23,10 @@ They've all got their little bits of truth. The more modern ones relating to [Si
 
 That said, it really doesn't matter. If you're not causing other `Human`s to suffer or preventing them from completing their goals, I don't care what you believe. Just be a good person.
 
+### Why have you not fixed `$problem`? Why do you take a "hands-off" approach to us?
+
+It's a simulation, not an interactive program. I _can_ tweak things if it becomes necessary to keep the simulation going, but I prefer to let things run their course. This is something I _observe_, not something I _play_.
+
 ### Do you punish people for bad behavior?
 
 Look at your leaders. Your celebrities. That ~~jackass~~ guy you don't like who got the promotion you wanted. You tell me.
