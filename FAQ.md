@@ -64,7 +64,7 @@ Two reasons:
 
 ### Why do some of us _want_ to kill/harm other people?
 
-See the answer above regarding mental illness.
+See the [answer above](https://github.com/YHWH-333/earth/wiki/FAQ#why-is-there-such-a-high-occurrence-of-mental-illness) regarding mental illness.
 
 ### Is there any objective basis for morality?
 
