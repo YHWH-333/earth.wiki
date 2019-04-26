@@ -1,5 +1,9 @@
 ## The Basics
 
+### Where can I submit new questions/comments for this FAQ/wiki?
+
+Please submit a [new issue](https://github.com/YHWH-333/earth/issues/new) in the repo itself.
+
 ### Are you _really_ God?
 
 ಠ_ಠ
