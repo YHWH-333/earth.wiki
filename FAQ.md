@@ -29,7 +29,7 @@ It's a simulation, not an interactive program. I _can_ tweak things if it become
 
 ### Do you punish people for bad behavior?
 
-Look at your leaders. Your celebrities. That ~~jackass~~ guy you don't like who got the promotion you wanted. You tell me.
+Look at your leaders. Your celebrities. That ~~jackass~~ guy you don't like who got the promotion you wanted. You tell Me.
 
 I take a hands-off approach in my simulation. I want to see how you guys handle the random situations that are thrown at you. Humans are by far the most interesting species I've put in charge of a planet to date.
 
@@ -37,7 +37,7 @@ I take a hands-off approach in my simulation. I want to see how you guys handle 
 
 I'll keep that one a secret, although I kinda gave you the answer in [this closed issue](https://github.com/YHWH-333/earth/issues/9). The fun is in making you guys figure out who you can trust as a "prophet."
 
-### What's with the quantum mechanics stuff? Superposition, uncertainty, wave/particle stuff?
+### What's with the quantum mechanics stuff? Superposition, uncertainty, wave/particle nonsense?
 
 It'll all be in the code. Have you ever considered that you only have so many senses? That there's a whole other realm of things you guys can't detect, nor even _think_ to detect? You guys just recently confirmed that gravity travels in waves. Waves through _what_? It's in the code.
 
@@ -87,3 +87,15 @@ Leadership on Earth has an inherent problem: you're all `Human`s, fallible in yo
 ### Is `[Insert Politician/Celebrity Here]` guilty of `[Insert Crime/Immoral Act Here]`?
 
 I could tell you. I have the data. But it's a lot more fun for Me to let all of you figure things out for yourselves. I'd prefer not to interfere.
+
+---
+
+## Miscellaneous
+
+### What's your favorite Human song?
+
+[_Bohemian Rhapsody_ by Queen](https://www.youtube.com/watch?v=fJ9rUzIMcZQ), of course. It's _everyone's_ favorite song when it comes on, even if not at all times.
+
+### Are extraterrestrials real?
+
+Oh I have no idea. I've been too busy watching you guys to look at many other parts of the simulation. I would _assume_ there are other randomly-generated civilizations _somewhere_, like the randomly-generated villages in _Minecraft_. Keep looking, I guess?
