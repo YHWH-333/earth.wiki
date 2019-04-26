@@ -103,3 +103,7 @@ I could tell you. I have the data. But it's a lot more fun for Me to let all of 
 ### Are extraterrestrials real?
 
 Oh I have no idea. I've been too busy watching you guys to look at many other parts of the simulation. I would _assume_ there are other randomly-generated civilizations _somewhere_, like the randomly-generated villages in _Minecraft_. Keep looking, I guess?
+
+### When will the world end?
+
+If you guys don't stop trying to set your planet on fire, it'll end sooner than I'd like. Recycle, dammit!
